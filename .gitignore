@@ -22,3 +22,41 @@
 # virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
 replay_pid*
+# compiled output
+bin/
+dist/
+target/
+node_modules/
+bower_components/
+lib/
+target/site/
+# IDEs and editors
+.idea/
+.project
+.metadata
+.settings/
+.classpath
+.sts4-cache/
+.recommenders
+ 
+# verions management
+.svn/
+ 
+# temporary file & other misc
+*~
+logs/
+${output.dir}/
+lib/
+*.jar
+*.log
+hs_err_pid*
+.attach_pid*
+.factorypath
+.fuse_hidden*
+*.lastUpdated
+_remote.repositories
+ 
+# UI
+modules.fileslist.json
+*.modules.fileslist.json
+*.html
